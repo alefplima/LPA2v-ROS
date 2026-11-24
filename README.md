@@ -1,5 +1,7 @@
 # LPA2v-ROS: Lógica Paraconsistente Anotada para ROS 2
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24497841.svg)](https://doi.org/10.5281/zenodo.24497841)
+
 Biblioteca da **Lógica Paraconsistente Anotada de dois valores (LPA2v / PAL2v)** para percepção e
 controle em robôs móveis e drones. O núcleo é em Python puro, sem dependências, e há nós ROS 2 prontos.
 O repositório traz também todos os ensaios do artigo *"Fusão paraconsistente de sensores redundantes com a
@@ -54,6 +56,8 @@ bash experiments/run_e5.sh              # E5, PX4 SITL (~5 h)
 ```
 
 ## Como citar
+Software: DOI [10.5281/zenodo.24497841](https://doi.org/10.5281/zenodo.24497841) (versão 1.0.0, usada no artigo);
+[10.5281/zenodo.24497840](https://doi.org/10.5281/zenodo.24497840) aponta sempre para a versão mais recente.
 Ver [CITATION.cff](CITATION.cff).
 
 ## Licença
