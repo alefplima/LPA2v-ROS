@@ -1,0 +1,36 @@
+[1/250] S0_nominal pal2v s0: pulada
+[2/250] S0_nominal mean s0: pulada
+[3/250] S0_nominal median s0: pulada
+[4/250] S0_nominal ivw s0: pulada
+[5/250] S0_nominal paraextrctr s0: com outro trabalhador
+[6/250] S1_travado pal2v s0: ok 1789 amostras
+[7/250] S1_travado mean s0: com outro trabalhador
+[8/250] S1_travado median s0: ok 1791 amostras
+[9/250] S1_travado ivw s0: com outro trabalhador
+[10/250] S1_travado paraextrctr s0: ok 1792 amostras
+[11/250] S2_picos pal2v s0: com outro trabalhador
+[12/250] S2_picos mean s0: ok 1767 amostras
+[13/250] S2_picos median s0: com outro trabalhador
+[14/250] S2_picos ivw s0: ok 1791 amostras
+[15/250] S2_picos paraextrctr s0: com outro trabalhador
+[16/250] S3_deriva pal2v s0: ok 1771 amostras
+[17/250] S3_deriva mean s0: com outro trabalhador
+[18/250] S3_deriva median s0: pulada
+[19/250] S3_deriva ivw s0: pulada
+[20/250] S3_deriva paraextrctr s0: pulada
+[21/250] S4_dropout pal2v s0: ok 1778 amostras
+[22/250] S4_dropout mean s0: com outro trabalhador
+[23/250] S4_dropout median s0: ok 1791 amostras
+[24/250] S4_dropout ivw s0: com outro trabalhador
+[25/250] S4_dropout paraextrctr s0: ok 1791 amostras
+[26/250] S0_nominal pal2v s1: com outro trabalhador
+[27/250] S0_nominal mean s1: ok 1787 amostras
+[28/250] S0_nominal median s1: com outro trabalhador
+[29/250] S0_nominal ivw s1: ok 1773 amostras
+[30/250] S0_nominal paraextrctr s1: com outro trabalhador
+[31/250] S1_travado pal2v s1: FALHOU (sem CSV em 169 s)
+[32/250] S1_travado mean s1: com outro trabalhador
+[33/250] S1_travado median s1: FALHOU (sem CSV em 169 s)
+[34/250] S1_travado ivw s1: com outro trabalhador
+[35/250] S1_travado paraextrctr s1: FALHOU (sem CSV em 169 s)
+[36/250] S2_picos pal2v s1: com outro trabalhador

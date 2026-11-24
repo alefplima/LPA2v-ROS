@@ -1,0 +1,181 @@
+[1/180] S0_nominal pal2v s0: pulada
+[2/180] S0_nominal mean s0: pulada
+[3/180] S0_nominal median s0: pulada
+[4/180] S0_nominal ivw s0: pulada
+[5/180] S0_nominal paraextrctr s0: pulada
+[6/180] S0_nominal kf_chi2 s0: ok 1201 amostras
+[7/180] S1_travado pal2v s0: pulada
+[8/180] S1_travado mean s0: pulada
+[9/180] S1_travado median s0: pulada
+[10/180] S1_travado ivw s0: pulada
+[11/180] S1_travado paraextrctr s0: pulada
+[12/180] S1_travado kf_chi2 s0: ok 1200 amostras
+[13/180] S3_deriva pal2v s0: pulada
+[14/180] S3_deriva mean s0: pulada
+[15/180] S3_deriva median s0: pulada
+[16/180] S3_deriva ivw s0: pulada
+[17/180] S3_deriva paraextrctr s0: pulada
+[18/180] S3_deriva kf_chi2 s0: ok 1200 amostras
+[19/180] S4_dropout pal2v s0: pulada
+[20/180] S4_dropout mean s0: pulada
+[21/180] S4_dropout median s0: pulada
+[22/180] S4_dropout ivw s0: pulada
+[23/180] S4_dropout paraextrctr s0: pulada
+[24/180] S4_dropout kf_chi2 s0: ok 1200 amostras
+[25/180] S5_salto_gps pal2v s0: pulada
+[26/180] S5_salto_gps mean s0: pulada
+[27/180] S5_salto_gps median s0: pulada
+[28/180] S5_salto_gps ivw s0: pulada
+[29/180] S5_salto_gps paraextrctr s0: pulada
+[30/180] S5_salto_gps kf_chi2 s0: ok 1200 amostras
+[31/180] S6_duplo pal2v s0: ok 1200 amostras
+[32/180] S6_duplo mean s0: ok 1199 amostras
+[33/180] S6_duplo median s0: ok 1200 amostras
+[34/180] S6_duplo ivw s0: ok 1199 amostras
+[35/180] S6_duplo paraextrctr s0: ok 1199 amostras
+[36/180] S6_duplo kf_chi2 s0: ok 1200 amostras
+[37/180] S0_nominal pal2v s1: pulada
+[38/180] S0_nominal mean s1: pulada
+[39/180] S0_nominal median s1: pulada
+[40/180] S0_nominal ivw s1: pulada
+[41/180] S0_nominal paraextrctr s1: pulada
+[42/180] S0_nominal kf_chi2 s1: ok 1199 amostras
+[43/180] S1_travado pal2v s1: pulada
+[44/180] S1_travado mean s1: pulada
+[45/180] S1_travado median s1: pulada
+[46/180] S1_travado ivw s1: pulada
+[47/180] S1_travado paraextrctr s1: pulada
+[48/180] S1_travado kf_chi2 s1: ok 1200 amostras
+[49/180] S3_deriva pal2v s1: pulada
+[50/180] S3_deriva mean s1: pulada
+[51/180] S3_deriva median s1: pulada
+[52/180] S3_deriva ivw s1: pulada
+[53/180] S3_deriva paraextrctr s1: pulada
+[54/180] S3_deriva kf_chi2 s1: ok 1199 amostras
+[55/180] S4_dropout pal2v s1: pulada
+[56/180] S4_dropout mean s1: pulada
+[57/180] S4_dropout median s1: pulada
+[58/180] S4_dropout ivw s1: ok 1200 amostras
+[59/180] S4_dropout paraextrctr s1: ok 1200 amostras
+[60/180] S4_dropout kf_chi2 s1: ok 1200 amostras
+[61/180] S5_salto_gps pal2v s1: pulada
+[62/180] S5_salto_gps mean s1: ok 1200 amostras
+[63/180] S5_salto_gps median s1: ok 1200 amostras
+[64/180] S5_salto_gps ivw s1: ok 1200 amostras
+[65/180] S5_salto_gps paraextrctr s1: ok 1200 amostras
+[66/180] S5_salto_gps kf_chi2 s1: ok 1199 amostras
+[67/180] S6_duplo pal2v s1: ok 1200 amostras
+[68/180] S6_duplo mean s1: ok 1200 amostras
+[69/180] S6_duplo median s1: ok 1200 amostras
+[70/180] S6_duplo ivw s1: ok 1200 amostras
+[71/180] S6_duplo paraextrctr s1: ok 1200 amostras
+[72/180] S6_duplo kf_chi2 s1: ok 1200 amostras
+[73/180] S0_nominal pal2v s2: ok 1200 amostras
+[74/180] S0_nominal mean s2: ok 1200 amostras
+[75/180] S0_nominal median s2: ok 1200 amostras
+[76/180] S0_nominal ivw s2: ok 1199 amostras
+[77/180] S0_nominal paraextrctr s2: ok 1200 amostras
+[78/180] S0_nominal kf_chi2 s2: ok 1199 amostras
+[79/180] S1_travado pal2v s2: ok 1200 amostras
+[80/180] S1_travado mean s2: ok 1201 amostras
+[81/180] S1_travado median s2: ok 1200 amostras
+[82/180] S1_travado ivw s2: ok 1200 amostras
+[83/180] S1_travado paraextrctr s2: ok 1200 amostras
+[84/180] S1_travado kf_chi2 s2: ok 1200 amostras
+[85/180] S3_deriva pal2v s2: ok 1200 amostras
+[86/180] S3_deriva mean s2: ok 1199 amostras
+[87/180] S3_deriva median s2: ok 1200 amostras
+[88/180] S3_deriva ivw s2: ok 1200 amostras
+[89/180] S3_deriva paraextrctr s2: ok 1200 amostras
+[90/180] S3_deriva kf_chi2 s2: ok 1200 amostras
+[91/180] S4_dropout pal2v s2: ok 1200 amostras
+[92/180] S4_dropout mean s2: ok 1199 amostras
+[93/180] S4_dropout median s2: ok 1200 amostras
+[94/180] S4_dropout ivw s2: ok 1200 amostras
+[95/180] S4_dropout paraextrctr s2: ok 1200 amostras
+[96/180] S4_dropout kf_chi2 s2: ok 1200 amostras
+[97/180] S5_salto_gps pal2v s2: ok 1200 amostras
+[98/180] S5_salto_gps mean s2: ok 1199 amostras
+[99/180] S5_salto_gps median s2: ok 1200 amostras
+[100/180] S5_salto_gps ivw s2: ok 1200 amostras
+[101/180] S5_salto_gps paraextrctr s2: ok 1200 amostras
+[102/180] S5_salto_gps kf_chi2 s2: ok 1199 amostras
+[103/180] S6_duplo pal2v s2: ok 1200 amostras
+[104/180] S6_duplo mean s2: ok 1200 amostras
+[105/180] S6_duplo median s2: ok 1199 amostras
+[106/180] S6_duplo ivw s2: ok 1200 amostras
+[107/180] S6_duplo paraextrctr s2: ok 1200 amostras
+[108/180] S6_duplo kf_chi2 s2: ok 1200 amostras
+[109/180] S0_nominal pal2v s3: ok 1200 amostras
+[110/180] S0_nominal mean s3: ok 1199 amostras
+[111/180] S0_nominal median s3: ok 1200 amostras
+[112/180] S0_nominal ivw s3: ok 1199 amostras
+[113/180] S0_nominal paraextrctr s3: ok 1200 amostras
+[114/180] S0_nominal kf_chi2 s3: ok 1199 amostras
+[115/180] S1_travado pal2v s3: ok 1200 amostras
+[116/180] S1_travado mean s3: ok 1200 amostras
+[117/180] S1_travado median s3: ok 1200 amostras
+[118/180] S1_travado ivw s3: ok 1200 amostras
+[119/180] S1_travado paraextrctr s3: ok 1200 amostras
+[120/180] S1_travado kf_chi2 s3: ok 1200 amostras
+[121/180] S3_deriva pal2v s3: ok 1200 amostras
+[122/180] S3_deriva mean s3: ok 1200 amostras
+[123/180] S3_deriva median s3: ok 1199 amostras
+[124/180] S3_deriva ivw s3: ok 1198 amostras
+[125/180] S3_deriva paraextrctr s3: ok 1199 amostras
+[126/180] S3_deriva kf_chi2 s3: ok 1200 amostras
+[127/180] S4_dropout pal2v s3: ok 1200 amostras
+[128/180] S4_dropout mean s3: ok 1198 amostras
+[129/180] S4_dropout median s3: ok 1199 amostras
+[130/180] S4_dropout ivw s3: ok 1200 amostras
+[131/180] S4_dropout paraextrctr s3: ok 1200 amostras
+[132/180] S4_dropout kf_chi2 s3: ok 1200 amostras
+[133/180] S5_salto_gps pal2v s3: ok 1200 amostras
+[134/180] S5_salto_gps mean s3: ok 1200 amostras
+[135/180] S5_salto_gps median s3: ok 1200 amostras
+[136/180] S5_salto_gps ivw s3: ok 1199 amostras
+[137/180] S5_salto_gps paraextrctr s3: ok 1200 amostras
+[138/180] S5_salto_gps kf_chi2 s3: ok 1200 amostras
+[139/180] S6_duplo pal2v s3: ok 1200 amostras
+[140/180] S6_duplo mean s3: ok 1200 amostras
+[141/180] S6_duplo median s3: ok 1199 amostras
+[142/180] S6_duplo ivw s3: ok 1200 amostras
+[143/180] S6_duplo paraextrctr s3: ok 1200 amostras
+[144/180] S6_duplo kf_chi2 s3: ok 1200 amostras
+[145/180] S0_nominal pal2v s4: ok 1200 amostras
+[146/180] S0_nominal mean s4: ok 1200 amostras
+[147/180] S0_nominal median s4: ok 1199 amostras
+[148/180] S0_nominal ivw s4: ok 1200 amostras
+[149/180] S0_nominal paraextrctr s4: ok 1199 amostras
+[150/180] S0_nominal kf_chi2 s4: ok 1199 amostras
+[151/180] S1_travado pal2v s4: ok 1200 amostras
+[152/180] S1_travado mean s4: ok 1200 amostras
+[153/180] S1_travado median s4: ok 1200 amostras
+[154/180] S1_travado ivw s4: ok 1199 amostras
+[155/180] S1_travado paraextrctr s4: ok 1200 amostras
+[156/180] S1_travado kf_chi2 s4: ok 1200 amostras
+[157/180] S3_deriva pal2v s4: ok 1200 amostras
+[158/180] S3_deriva mean s4: ok 1200 amostras
+[159/180] S3_deriva median s4: ok 1199 amostras
+[160/180] S3_deriva ivw s4: ok 1200 amostras
+[161/180] S3_deriva paraextrctr s4: ok 1199 amostras
+[162/180] S3_deriva kf_chi2 s4: ok 1200 amostras
+[163/180] S4_dropout pal2v s4: ok 1200 amostras
+[164/180] S4_dropout mean s4: ok 1200 amostras
+[165/180] S4_dropout median s4: ok 1200 amostras
+[166/180] S4_dropout ivw s4: ok 1200 amostras
+[167/180] S4_dropout paraextrctr s4: ok 1199 amostras
+[168/180] S4_dropout kf_chi2 s4: ok 1200 amostras
+[169/180] S5_salto_gps pal2v s4: ok 1199 amostras
+[170/180] S5_salto_gps mean s4: ok 1200 amostras
+[171/180] S5_salto_gps median s4: ok 1200 amostras
+[172/180] S5_salto_gps ivw s4: ok 1200 amostras
+[173/180] S5_salto_gps paraextrctr s4: ok 1200 amostras
+[174/180] S5_salto_gps kf_chi2 s4: ok 1200 amostras
+[175/180] S6_duplo pal2v s4: ok 1199 amostras
+[176/180] S6_duplo mean s4: ok 1200 amostras
+[177/180] S6_duplo median s4: ok 1200 amostras
+[178/180] S6_duplo ivw s4: ok 1199 amostras
+[179/180] S6_duplo paraextrctr s4: ok 1200 amostras
+[180/180] S6_duplo kf_chi2 s4: ok 1199 amostras
+fim

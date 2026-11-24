@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>lpa2v_ros</name>
+  <version>1.0.0</version>
+  <description>Nós ROS 2 (análise, fusão, filtro e controle) baseados na Lógica Paraconsistente Anotada de dois valores (LPA2v)</description>
+  <maintainer email="alessandro.lima@unisanta.br">Alessandro Ferreira Paz Lima</maintainer>
+  <license>Apache-2.0</license>
+
+  <exec_depend>lpa2v</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>diagnostic_msgs</exec_depend>
+  <exec_depend>lpa2v_msgs</exec_depend>
+
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

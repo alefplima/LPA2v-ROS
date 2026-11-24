@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>lpa2v_px4</name>
+  <version>1.0.0</version>
+  <description>Ensaio E5 (PX4 SITL x500 no Gazebo): altitude por fusão LPA2v de baro + LiDAR + GPS sob falhas</description>
+  <maintainer email="alessandro.lima@unisanta.br">Alessandro Ferreira Paz Lima</maintainer>
+  <license>Apache-2.0</license>
+  <exec_depend>lpa2v</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>px4_msgs</exec_depend>
+  <exec_depend>lpa2v_msgs</exec_depend>
+  <exec_depend>lpa2v_ros</exec_depend>
+  <exec_depend>lpa2v_sim</exec_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

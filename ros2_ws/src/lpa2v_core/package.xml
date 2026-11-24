@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>lpa2v</name>
+  <version>1.0.0</version>
+  <description>Núcleo da Lógica Paraconsistente Anotada de dois valores (LPA2v/PAL2v) em Python puro: NAP, Para-Analisador, ParaExtrctr, filtro PAL2v, PAL2vFusion e PAL2v-PI. Sem dependências.</description>
+  <maintainer email="alessandro.lima@unisanta.br">Alessandro Ferreira Paz Lima</maintainer>
+  <license>Apache-2.0</license>
+  <test_depend>python3-pytest</test_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

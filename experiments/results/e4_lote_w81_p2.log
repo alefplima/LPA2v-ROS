@@ -1,0 +1,361 @@
+[1/360] S0_nominal pal2v s0: pulada
+[2/360] S0_nominal mean s0: pulada
+[3/360] S0_nominal median s0: pulada
+[4/360] S0_nominal ivw s0: pulada
+[5/360] S0_nominal paraextrctr s0: pulada
+[6/360] S0_nominal kf_chi2 s0: ok 1793 amostras
+[7/360] S1_travado pal2v s0: pulada
+[8/360] S1_travado mean s0: pulada
+[9/360] S1_travado median s0: pulada
+[10/360] S1_travado ivw s0: pulada
+[11/360] S1_travado paraextrctr s0: pulada
+[12/360] S1_travado kf_chi2 s0: ok 1788 amostras
+[13/360] S2_picos pal2v s0: pulada
+[14/360] S2_picos mean s0: pulada
+[15/360] S2_picos median s0: pulada
+[16/360] S2_picos ivw s0: pulada
+[17/360] S2_picos paraextrctr s0: pulada
+[18/360] S2_picos kf_chi2 s0: ok 1791 amostras
+[19/360] S3_deriva pal2v s0: pulada
+[20/360] S3_deriva mean s0: pulada
+[21/360] S3_deriva median s0: pulada
+[22/360] S3_deriva ivw s0: pulada
+[23/360] S3_deriva paraextrctr s0: pulada
+[24/360] S3_deriva kf_chi2 s0: ok 1792 amostras
+[25/360] S4_dropout pal2v s0: pulada
+[26/360] S4_dropout mean s0: pulada
+[27/360] S4_dropout median s0: pulada
+[28/360] S4_dropout ivw s0: pulada
+[29/360] S4_dropout paraextrctr s0: pulada
+[30/360] S4_dropout kf_chi2 s0: ok 1791 amostras
+[31/360] S6_duplo pal2v s0: ok 1786 amostras
+[32/360] S6_duplo mean s0: ok 1792 amostras
+[33/360] S6_duplo median s0: ok 1787 amostras
+[34/360] S6_duplo ivw s0: ok 1792 amostras
+[35/360] S6_duplo paraextrctr s0: ok 1792 amostras
+[36/360] S6_duplo kf_chi2 s0: ok 1792 amostras
+[37/360] S0_nominal pal2v s1: pulada
+[38/360] S0_nominal mean s1: pulada
+[39/360] S0_nominal median s1: pulada
+[40/360] S0_nominal ivw s1: pulada
+[41/360] S0_nominal paraextrctr s1: ok 1790 amostras
+[42/360] S0_nominal kf_chi2 s1: ok 1789 amostras
+[43/360] S1_travado pal2v s1: ok 1791 amostras
+[44/360] S1_travado mean s1: ok 1790 amostras
+[45/360] S1_travado median s1: ok 1791 amostras
+[46/360] S1_travado ivw s1: pulada
+[47/360] S1_travado paraextrctr s1: ok 1791 amostras
+[48/360] S1_travado kf_chi2 s1: ok 1792 amostras
+[49/360] S2_picos pal2v s1: ok 1792 amostras
+[50/360] S2_picos mean s1: ok 1791 amostras
+[51/360] S2_picos median s1: pulada
+[52/360] S2_picos ivw s1: pulada
+[53/360] S2_picos paraextrctr s1: pulada
+[54/360] S2_picos kf_chi2 s1: ok 1791 amostras
+[55/360] S3_deriva pal2v s1: pulada
+[56/360] S3_deriva mean s1: pulada
+[57/360] S3_deriva median s1: pulada
+[58/360] S3_deriva ivw s1: pulada
+[59/360] S3_deriva paraextrctr s1: pulada
+[60/360] S3_deriva kf_chi2 s1: ok 1791 amostras
+[61/360] S4_dropout pal2v s1: pulada
+[62/360] S4_dropout mean s1: pulada
+[63/360] S4_dropout median s1: pulada
+[64/360] S4_dropout ivw s1: pulada
+[65/360] S4_dropout paraextrctr s1: pulada
+[66/360] S4_dropout kf_chi2 s1: ok 1793 amostras
+[67/360] S6_duplo pal2v s1: ok 1792 amostras
+[68/360] S6_duplo mean s1: ok 1792 amostras
+[69/360] S6_duplo median s1: ok 1790 amostras
+[70/360] S6_duplo ivw s1: ok 1779 amostras
+[71/360] S6_duplo paraextrctr s1: ok 1792 amostras
+[72/360] S6_duplo kf_chi2 s1: ok 1790 amostras
+[73/360] S0_nominal pal2v s2: pulada
+[74/360] S0_nominal mean s2: pulada
+[75/360] S0_nominal median s2: pulada
+[76/360] S0_nominal ivw s2: pulada
+[77/360] S0_nominal paraextrctr s2: pulada
+[78/360] S0_nominal kf_chi2 s2: ok 1793 amostras
+[79/360] S1_travado pal2v s2: pulada
+[80/360] S1_travado mean s2: pulada
+[81/360] S1_travado median s2: pulada
+[82/360] S1_travado ivw s2: pulada
+[83/360] S1_travado paraextrctr s2: pulada
+[84/360] S1_travado kf_chi2 s2: ok 1792 amostras
+[85/360] S2_picos pal2v s2: pulada
+[86/360] S2_picos mean s2: pulada
+[87/360] S2_picos median s2: pulada
+[88/360] S2_picos ivw s2: ok 1791 amostras
+[89/360] S2_picos paraextrctr s2: pulada
+[90/360] S2_picos kf_chi2 s2: ok 1792 amostras
+[91/360] S3_deriva pal2v s2: pulada
+[92/360] S3_deriva mean s2: pulada
+[93/360] S3_deriva median s2: pulada
+[94/360] S3_deriva ivw s2: pulada
+[95/360] S3_deriva paraextrctr s2: pulada
+[96/360] S3_deriva kf_chi2 s2: ok 1792 amostras
+[97/360] S4_dropout pal2v s2: pulada
+[98/360] S4_dropout mean s2: pulada
+[99/360] S4_dropout median s2: pulada
+[100/360] S4_dropout ivw s2: pulada
+[101/360] S4_dropout paraextrctr s2: pulada
+[102/360] S4_dropout kf_chi2 s2: ok 1789 amostras
+[103/360] S6_duplo pal2v s2: ok 1791 amostras
+[104/360] S6_duplo mean s2: ok 1790 amostras
+[105/360] S6_duplo median s2: ok 1789 amostras
+[106/360] S6_duplo ivw s2: ok 1790 amostras
+[107/360] S6_duplo paraextrctr s2: ok 1791 amostras
+[108/360] S6_duplo kf_chi2 s2: ok 1790 amostras
+[109/360] S0_nominal pal2v s3: pulada
+[110/360] S0_nominal mean s3: pulada
+[111/360] S0_nominal median s3: pulada
+[112/360] S0_nominal ivw s3: pulada
+[113/360] S0_nominal paraextrctr s3: pulada
+[114/360] S0_nominal kf_chi2 s3: ok 1791 amostras
+[115/360] S1_travado pal2v s3: pulada
+[116/360] S1_travado mean s3: ok 1791 amostras
+[117/360] S1_travado median s3: pulada
+[118/360] S1_travado ivw s3: pulada
+[119/360] S1_travado paraextrctr s3: ok 1790 amostras
+[120/360] S1_travado kf_chi2 s3: ok 1790 amostras
+[121/360] S2_picos pal2v s3: ok 1785 amostras
+[122/360] S2_picos mean s3: pulada
+[123/360] S2_picos median s3: pulada
+[124/360] S2_picos ivw s3: pulada
+[125/360] S2_picos paraextrctr s3: pulada
+[126/360] S2_picos kf_chi2 s3: ok 1792 amostras
+[127/360] S3_deriva pal2v s3: pulada
+[128/360] S3_deriva mean s3: pulada
+[129/360] S3_deriva median s3: pulada
+[130/360] S3_deriva ivw s3: pulada
+[131/360] S3_deriva paraextrctr s3: pulada
+[132/360] S3_deriva kf_chi2 s3: ok 1791 amostras
+[133/360] S4_dropout pal2v s3: pulada
+[134/360] S4_dropout mean s3: ok 1791 amostras
+[135/360] S4_dropout median s3: pulada
+[136/360] S4_dropout ivw s3: pulada
+[137/360] S4_dropout paraextrctr s3: pulada
+[138/360] S4_dropout kf_chi2 s3: ok 1793 amostras
+[139/360] S6_duplo pal2v s3: ok 1792 amostras
+[140/360] S6_duplo mean s3: ok 1793 amostras
+[141/360] S6_duplo median s3: ok 1780 amostras
+[142/360] S6_duplo ivw s3: ok 1792 amostras
+[143/360] S6_duplo paraextrctr s3: ok 1792 amostras
+[144/360] S6_duplo kf_chi2 s3: ok 1790 amostras
+[145/360] S0_nominal pal2v s4: pulada
+[146/360] S0_nominal mean s4: pulada
+[147/360] S0_nominal median s4: pulada
+[148/360] S0_nominal ivw s4: pulada
+[149/360] S0_nominal paraextrctr s4: pulada
+[150/360] S0_nominal kf_chi2 s4: ok 1775 amostras
+[151/360] S1_travado pal2v s4: pulada
+[152/360] S1_travado mean s4: pulada
+[153/360] S1_travado median s4: pulada
+[154/360] S1_travado ivw s4: pulada
+[155/360] S1_travado paraextrctr s4: pulada
+[156/360] S1_travado kf_chi2 s4: ok 1791 amostras
+[157/360] S2_picos pal2v s4: pulada
+[158/360] S2_picos mean s4: pulada
+[159/360] S2_picos median s4: pulada
+[160/360] S2_picos ivw s4: pulada
+[161/360] S2_picos paraextrctr s4: pulada
+[162/360] S2_picos kf_chi2 s4: ok 1791 amostras
+[163/360] S3_deriva pal2v s4: pulada
+[164/360] S3_deriva mean s4: pulada
+[165/360] S3_deriva median s4: pulada
+[166/360] S3_deriva ivw s4: pulada
+[167/360] S3_deriva paraextrctr s4: pulada
+[168/360] S3_deriva kf_chi2 s4: ok 1791 amostras
+[169/360] S4_dropout pal2v s4: pulada
+[170/360] S4_dropout mean s4: pulada
+[171/360] S4_dropout median s4: pulada
+[172/360] S4_dropout ivw s4: pulada
+[173/360] S4_dropout paraextrctr s4: pulada
+[174/360] S4_dropout kf_chi2 s4: ok 1790 amostras
+[175/360] S6_duplo pal2v s4: ok 1788 amostras
+[176/360] S6_duplo mean s4: ok 1792 amostras
+[177/360] S6_duplo median s4: ok 1790 amostras
+[178/360] S6_duplo ivw s4: ok 1780 amostras
+[179/360] S6_duplo paraextrctr s4: ok 1790 amostras
+[180/360] S6_duplo kf_chi2 s4: ok 1791 amostras
+[181/360] S0_nominal pal2v s5: pulada
+[182/360] S0_nominal mean s5: pulada
+[183/360] S0_nominal median s5: pulada
+[184/360] S0_nominal ivw s5: pulada
+[185/360] S0_nominal paraextrctr s5: pulada
+[186/360] S0_nominal kf_chi2 s5: ok 1791 amostras
+[187/360] S1_travado pal2v s5: pulada
+[188/360] S1_travado mean s5: pulada
+[189/360] S1_travado median s5: pulada
+[190/360] S1_travado ivw s5: pulada
+[191/360] S1_travado paraextrctr s5: pulada
+[192/360] S1_travado kf_chi2 s5: ok 1791 amostras
+[193/360] S2_picos pal2v s5: pulada
+[194/360] S2_picos mean s5: pulada
+[195/360] S2_picos median s5: pulada
+[196/360] S2_picos ivw s5: pulada
+[197/360] S2_picos paraextrctr s5: pulada
+[198/360] S2_picos kf_chi2 s5: ok 1791 amostras
+[199/360] S3_deriva pal2v s5: pulada
+[200/360] S3_deriva mean s5: pulada
+[201/360] S3_deriva median s5: pulada
+[202/360] S3_deriva ivw s5: pulada
+[203/360] S3_deriva paraextrctr s5: pulada
+[204/360] S3_deriva kf_chi2 s5: ok 1792 amostras
+[205/360] S4_dropout pal2v s5: pulada
+[206/360] S4_dropout mean s5: pulada
+[207/360] S4_dropout median s5: pulada
+[208/360] S4_dropout ivw s5: pulada
+[209/360] S4_dropout paraextrctr s5: pulada
+[210/360] S4_dropout kf_chi2 s5: ok 1785 amostras
+[211/360] S6_duplo pal2v s5: ok 1792 amostras
+[212/360] S6_duplo mean s5: ok 1791 amostras
+[213/360] S6_duplo median s5: ok 1791 amostras
+[214/360] S6_duplo ivw s5: ok 1792 amostras
+[215/360] S6_duplo paraextrctr s5: ok 1793 amostras
+[216/360] S6_duplo kf_chi2 s5: ok 1789 amostras
+[217/360] S0_nominal pal2v s6: pulada
+[218/360] S0_nominal mean s6: pulada
+[219/360] S0_nominal median s6: pulada
+[220/360] S0_nominal ivw s6: pulada
+[221/360] S0_nominal paraextrctr s6: pulada
+[222/360] S0_nominal kf_chi2 s6: ok 1791 amostras
+[223/360] S1_travado pal2v s6: pulada
+[224/360] S1_travado mean s6: pulada
+[225/360] S1_travado median s6: pulada
+[226/360] S1_travado ivw s6: pulada
+[227/360] S1_travado paraextrctr s6: pulada
+[228/360] S1_travado kf_chi2 s6: ok 1790 amostras
+[229/360] S2_picos pal2v s6: pulada
+[230/360] S2_picos mean s6: pulada
+[231/360] S2_picos median s6: pulada
+[232/360] S2_picos ivw s6: pulada
+[233/360] S2_picos paraextrctr s6: pulada
+[234/360] S2_picos kf_chi2 s6: ok 1778 amostras
+[235/360] S3_deriva pal2v s6: pulada
+[236/360] S3_deriva mean s6: pulada
+[237/360] S3_deriva median s6: pulada
+[238/360] S3_deriva ivw s6: pulada
+[239/360] S3_deriva paraextrctr s6: pulada
+[240/360] S3_deriva kf_chi2 s6: ok 1792 amostras
+[241/360] S4_dropout pal2v s6: pulada
+[242/360] S4_dropout mean s6: pulada
+[243/360] S4_dropout median s6: pulada
+[244/360] S4_dropout ivw s6: pulada
+[245/360] S4_dropout paraextrctr s6: pulada
+[246/360] S4_dropout kf_chi2 s6: ok 1789 amostras
+[247/360] S6_duplo pal2v s6: ok 1789 amostras
+[248/360] S6_duplo mean s6: ok 1790 amostras
+[249/360] S6_duplo median s6: ok 1791 amostras
+[250/360] S6_duplo ivw s6: ok 1792 amostras
+[251/360] S6_duplo paraextrctr s6: ok 1790 amostras
+[252/360] S6_duplo kf_chi2 s6: ok 1788 amostras
+[253/360] S0_nominal pal2v s7: pulada
+[254/360] S0_nominal mean s7: pulada
+[255/360] S0_nominal median s7: pulada
+[256/360] S0_nominal ivw s7: pulada
+[257/360] S0_nominal paraextrctr s7: pulada
+[258/360] S0_nominal kf_chi2 s7: ok 1792 amostras
+[259/360] S1_travado pal2v s7: pulada
+[260/360] S1_travado mean s7: pulada
+[261/360] S1_travado median s7: pulada
+[262/360] S1_travado ivw s7: pulada
+[263/360] S1_travado paraextrctr s7: pulada
+[264/360] S1_travado kf_chi2 s7: ok 1789 amostras
+[265/360] S2_picos pal2v s7: pulada
+[266/360] S2_picos mean s7: pulada
+[267/360] S2_picos median s7: pulada
+[268/360] S2_picos ivw s7: pulada
+[269/360] S2_picos paraextrctr s7: pulada
+[270/360] S2_picos kf_chi2 s7: ok 1791 amostras
+[271/360] S3_deriva pal2v s7: pulada
+[272/360] S3_deriva mean s7: pulada
+[273/360] S3_deriva median s7: pulada
+[274/360] S3_deriva ivw s7: pulada
+[275/360] S3_deriva paraextrctr s7: pulada
+[276/360] S3_deriva kf_chi2 s7: ok 1784 amostras
+[277/360] S4_dropout pal2v s7: pulada
+[278/360] S4_dropout mean s7: pulada
+[279/360] S4_dropout median s7: pulada
+[280/360] S4_dropout ivw s7: pulada
+[281/360] S4_dropout paraextrctr s7: pulada
+[282/360] S4_dropout kf_chi2 s7: ok 1792 amostras
+[283/360] S6_duplo pal2v s7: ok 1792 amostras
+[284/360] S6_duplo mean s7: ok 1787 amostras
+[285/360] S6_duplo median s7: ok 1789 amostras
+[286/360] S6_duplo ivw s7: ok 1790 amostras
+[287/360] S6_duplo paraextrctr s7: ok 1792 amostras
+[288/360] S6_duplo kf_chi2 s7: ok 1792 amostras
+[289/360] S0_nominal pal2v s8: pulada
+[290/360] S0_nominal mean s8: pulada
+[291/360] S0_nominal median s8: pulada
+[292/360] S0_nominal ivw s8: pulada
+[293/360] S0_nominal paraextrctr s8: pulada
+[294/360] S0_nominal kf_chi2 s8: ok 1791 amostras
+[295/360] S1_travado pal2v s8: pulada
+[296/360] S1_travado mean s8: pulada
+[297/360] S1_travado median s8: pulada
+[298/360] S1_travado ivw s8: pulada
+[299/360] S1_travado paraextrctr s8: pulada
+[300/360] S1_travado kf_chi2 s8: ok 1791 amostras
+[301/360] S2_picos pal2v s8: pulada
+[302/360] S2_picos mean s8: pulada
+[303/360] S2_picos median s8: pulada
+[304/360] S2_picos ivw s8: pulada
+[305/360] S2_picos paraextrctr s8: pulada
+[306/360] S2_picos kf_chi2 s8: ok 1791 amostras
+[307/360] S3_deriva pal2v s8: pulada
+[308/360] S3_deriva mean s8: pulada
+[309/360] S3_deriva median s8: pulada
+[310/360] S3_deriva ivw s8: pulada
+[311/360] S3_deriva paraextrctr s8: pulada
+[312/360] S3_deriva kf_chi2 s8: ok 1792 amostras
+[313/360] S4_dropout pal2v s8: pulada
+[314/360] S4_dropout mean s8: pulada
+[315/360] S4_dropout median s8: pulada
+[316/360] S4_dropout ivw s8: pulada
+[317/360] S4_dropout paraextrctr s8: pulada
+[318/360] S4_dropout kf_chi2 s8: ok 1792 amostras
+[319/360] S6_duplo pal2v s8: ok 1791 amostras
+[320/360] S6_duplo mean s8: ok 1786 amostras
+[321/360] S6_duplo median s8: ok 1791 amostras
+[322/360] S6_duplo ivw s8: ok 1771 amostras
+[323/360] S6_duplo paraextrctr s8: ok 1791 amostras
+[324/360] S6_duplo kf_chi2 s8: ok 1770 amostras
+[325/360] S0_nominal pal2v s9: pulada
+[326/360] S0_nominal mean s9: pulada
+[327/360] S0_nominal median s9: pulada
+[328/360] S0_nominal ivw s9: pulada
+[329/360] S0_nominal paraextrctr s9: pulada
+[330/360] S0_nominal kf_chi2 s9: ok 1792 amostras
+[331/360] S1_travado pal2v s9: pulada
+[332/360] S1_travado mean s9: pulada
+[333/360] S1_travado median s9: pulada
+[334/360] S1_travado ivw s9: pulada
+[335/360] S1_travado paraextrctr s9: pulada
+[336/360] S1_travado kf_chi2 s9: ok 1793 amostras
+[337/360] S2_picos pal2v s9: pulada
+[338/360] S2_picos mean s9: pulada
+[339/360] S2_picos median s9: pulada
+[340/360] S2_picos ivw s9: pulada
+[341/360] S2_picos paraextrctr s9: pulada
+[342/360] S2_picos kf_chi2 s9: ok 1763 amostras
+[343/360] S3_deriva pal2v s9: pulada
+[344/360] S3_deriva mean s9: pulada
+[345/360] S3_deriva median s9: pulada
+[346/360] S3_deriva ivw s9: pulada
+[347/360] S3_deriva paraextrctr s9: pulada
+[348/360] S3_deriva kf_chi2 s9: FALHOU (sem CSV em 307 s)
+[349/360] S4_dropout pal2v s9: pulada
+[350/360] S4_dropout mean s9: pulada
+[351/360] S4_dropout median s9: pulada
+[352/360] S4_dropout ivw s9: pulada
+[353/360] S4_dropout paraextrctr s9: pulada
+[354/360] S4_dropout kf_chi2 s9: ok 1750 amostras
+[355/360] S6_duplo pal2v s9: ok 1784 amostras
+[356/360] S6_duplo mean s9: ok 1771 amostras
+[357/360] S6_duplo median s9: ok 1759 amostras
+[358/360] S6_duplo ivw s9: ok 1781 amostras
+[359/360] S6_duplo paraextrctr s9: ok 1776 amostras
+[360/360] S6_duplo kf_chi2 s9: ok 1773 amostras
+fim do lote

@@ -1,0 +1,22 @@
+# workspace ROS 2
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+__pycache__/
+*.egg-info/
+*.pyc
+
+# dados brutos dos lotes (publicados no Zenodo, ver DADOS.md)
+experiments/results/e4_runs/
+experiments/results/e5_runs/
+experiments/results/e5_piloto/
+experiments/results/v1_mediana/
+experiments/results/evidencias/
+dist/
+
+# artigo em preparação e PDFs de terceiros (direitos autorais)
+artigo/artigo_rascunho.md
+artigo/referencias/
+
+# notas locais
+PROXIMOS_PASSOS_UBUNTU.md

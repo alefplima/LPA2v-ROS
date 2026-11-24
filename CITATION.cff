@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Se usar este software, cite-o como abaixo."
+title: "LPA2v-ROS: Lógica Paraconsistente Anotada de dois valores para ROS 2"
+authors:
+  - family-names: "Lima"
+    given-names: "Alessandro Ferreira Paz"
+    affiliation: "Universidade Santa Cecília (UNISANTA)"
+version: "1.0.0"
+date-released: "2026-11-24"
+license: Apache-2.0
+repository-code: "https://github.com/alefplima/LPA2v-ROS"
+keywords:
+  - paraconsistent logic
+  - PAL2v
+  - sensor fusion
+  - fault tolerance
+  - ROS 2
+  - PX4
